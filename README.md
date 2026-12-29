@@ -35,7 +35,7 @@ design-system-engineering/
 | 本地校验 | `scripts/validate_skill.py` → **OK** |
 | human-craft 合规 | 已对齐 frontmatter 6 字段白名单、`license: MIT`、`Do NOT use for` 独占边界、`SKILL.md` 体积预算、零第三方依赖、无 `../` 上跳，补齐 `LICENSE` / `NOTICE` / `.gitattributes` / `plugin.json` / `.claude-plugin/plugin.json` |
 | 本地修的一个 bug | `scripts/validate_skill.py:51` 正则引号未闭合导致语法错误，已改为单引号外壳（原包仍在 `materials/` 可比对） |
-| GitHub | `Sorel-Verrieres/design-system-engineering`（private） |
+| GitHub | `Sorel-Verrieres/design-system-engineering`（public） |
 
 ## 本地命令
 
