@@ -1,0 +1,7 @@
+{
+  "name": "design-system-engineering",
+  "version": "1.0.1",
+  "license": "MIT",
+  "description": "Cross-design-system UI architecture, WCAG 2.2/APG accessibility engineering, Grice microcopy, trusted AI UX, and anti-AI-slop review skill for Claude Code.",
+  "skills": ".agents/skills"
+}

@@ -2,6 +2,13 @@
 
 All notable changes to `design-system-engineering` are documented here.
 
+## [1.0.1] - 2026-12-29
+
+### Changed
+
+- Align `SKILL.md` frontmatter with human-craft / Agent Skills open-standard hard gates: add `license: MIT` and explicit `Do NOT use for ...` exclusivity boundary in `description` (no behavior change).
+- Add repository engineering hygiene files matching human-craft layout: `LICENSE` (MIT), `NOTICE`, `.gitattributes` (LF enforcement), converged `.gitignore`, `plugin.json`, and `.claude-plugin/plugin.json`.
+
 ## [1.0.0] - 2026-12-29
 
 ### Added

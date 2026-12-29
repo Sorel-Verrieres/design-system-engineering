@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-system-engineering",
+  "version": "1.0.1",
+  "description": "Cross-design-system UI architecture, WCAG 2.2/APG accessibility engineering, Grice microcopy, trusted AI UX, and anti-AI-slop review skill with isolated dialect references (Apple HIG, Primer, Material 3, Ant Design v6, Fluent 2, IBM Carbon v11)."
+}

@@ -1,0 +1,14 @@
+# Keep skill files byte-stable: SKILL.md has a hard 20,000 byte budget
+# that CRLF conversion would eat into.
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.gitkeep text eol=lf
+*.sh text eol=lf
+
+# Binary assets, should any land here later
+*.png binary
+*.jpg binary
+*.gif binary
+*.zip binary

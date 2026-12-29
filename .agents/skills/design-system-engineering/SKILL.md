@@ -1,8 +1,9 @@
 ---
 name: design-system-engineering
-description: 跨设计系统 UI 架构、无障碍工程、Grice 微文案、AI 信任交互与反 AI Slop 审查技能。当用户要求设计或实现前端界面、构建组件库、使用 Apple HIG / GitHub Primer / Material Design 3 / Ant Design v6 / Fluent 2 / IBM Carbon 之一开发页面、优化报错与空状态文案、设计 AI 原生交互与审批流、编写 DESIGN.md 规范，或对现有 UI 做去平庸化（deslop）与无障碍审计时触发。
+description: 跨设计系统 UI 架构、无障碍工程、Grice 微文案、AI 信任交互与反 AI Slop 审查技能。当用户要求设计或实现前端界面、构建组件库、使用 Apple HIG / GitHub Primer / Material Design 3 / Ant Design v6 / Fluent 2 / IBM Carbon 之一开发页面、优化报错与空状态文案、设计 AI 原生交互与审批流、编写 DESIGN.md 规范，或对现有 UI 做去平庸化（deslop）与无障碍审计时触发。Do NOT use for README/CHANGELOG/Git commits/PR reviews, backend API architecture, or non-UI code refactoring.
+license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   last_verified: "2026-12-29"
 ---
 

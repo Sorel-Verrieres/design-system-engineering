@@ -1,0 +1,21 @@
+NOTICE
+
+design-system-engineering is licensed under the MIT License (see LICENSE).
+
+Clean-room statement:
+- All rules, routing tables, reference notes, validation scripts, and golden
+  evaluation cases in `.agents/skills/design-system-engineering/` are authored
+  independently from abstract engineering principles. No verbatim documentation
+  from upstream design systems or standards is included.
+
+Referenced open specifications and design systems (principles & terminology only):
+- Apple Human Interface Guidelines - https://developer.apple.com/design/human-interface-guidelines/
+- GitHub Primer Design System - https://primer.style/
+- Material Design 3 - https://m3.material.io/
+- Ant Design - https://ant.design/
+- Microsoft Fluent 2 - https://fluent2.microsoft.design/
+- IBM Carbon Design System - https://carbondesignsystem.com/
+- W3C WCAG 2.2 - https://www.w3.org/TR/WCAG22/
+- W3C WAI-ARIA Authoring Practices Guide (APG) - https://www.w3.org/WAI/ARIA/apg/
+- W3C Design Tokens Community Group (DTCG) - https://www.designtokens.org/
+- Grice's Cooperative Principle (H. P. Grice, 1975)
